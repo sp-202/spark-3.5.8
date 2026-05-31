@@ -34,6 +34,13 @@
   stroke-width: 1px;
 }
 
+/* Comet Native Node Styling (Databricks Photon Colors) */
+#plan-viz-graph svg g.node.comet-node rect {
+  fill: #FFDFA0;
+  stroke: #FFC03E;
+  stroke-width: 2px;
+}
+
 /* Highlight the SparkPlan node name */
 #plan-viz-graph svg text :first-child:not(.stageId-and-taskId-metrics) {
   font-weight: bold;
